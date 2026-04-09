@@ -2,9 +2,9 @@ import time
 import RPi.GPIO as GPIO
 import requests   # <-- ADD THIS
 
-# Telegram info
 BOT_TOKEN = "8602112698:AAEKx5G2-QBKjICIoXNiNFpdmKPv4LyM1YU"
 CHAT_ID = "8458468800"
+
 
 def send_telegram_alert():
     url = f"https://api.telegram.org/bot8602112698:AAEKx5G2-QBKjICIoXNiNFpdmKPv4LyM1YU/sendMessage"
